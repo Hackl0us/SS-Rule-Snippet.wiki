@@ -1,1 +1,1 @@
-Welcome to the Surge-Rule-Snippets wiki!
+欢迎阅读 SS(R) 实用规则片段 的 Wiki，请从右侧栏目中，选择您希望阅读的内容。
