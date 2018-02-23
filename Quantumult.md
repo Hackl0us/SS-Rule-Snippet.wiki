@@ -4,7 +4,7 @@
 ![](http://ok9svak43.bkt.clouddn.com/Fn6FV4OmHl3ZcczbbsfMzSKezanZ.PNG)
 2. 点击 Favourites 页面右上角的 + 号，弹出的菜单中，选择 Filter。
 ![](http://ok9svak43.bkt.clouddn.com/Fs3IZc2uAWKZliu5E_hA7ImI4QnS.PNG)
-3. 进入的页面中，General 一栏中， Name 输入 `Hackl0us Rules`，URL 粘贴规则地址：`https://raw.githubusercontent.com/Hackl0us/Surge-Rule-Snippets/master/LAZY_RULES/Quantumult.conf`。
+3. 进入的页面中，General 一栏中， Name 输入 `Hackl0us Rules`，URL 粘贴规则地址：`https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/LAZY_RULES/Quantumult.conf`。
 ![](http://ok9svak43.bkt.clouddn.com/Fr51x8dOnhHjCFjUR8dHnI4XOA1k.JPG)
 4. Option 一栏中勾选 Filter Action，然后点击右上角的 Save 按钮。
 ![](http://ok9svak43.bkt.clouddn.com/FtSOMbYllv6ddxuAzjM4nbZ_Dc0j.PNG)
