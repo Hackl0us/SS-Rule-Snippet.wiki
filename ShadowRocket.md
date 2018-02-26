@@ -1,5 +1,3 @@
-## ShadowRocket 规则导入方法
-
 1. 运行 ShadowRocket，点击下方菜单栏的『配置』，并选择『添加配置』。
 ![](http://ok9svak43.bkt.clouddn.com/FnEIoGGers95RHVmmhpWlN5agGTK.PNG)
 2. 在弹出的窗口中，粘贴规则 URL：`https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/LAZY_RULES/ShadowRocket.conf`，点击『下载』按钮。
