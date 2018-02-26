@@ -3,5 +3,6 @@
 * [Quantumult](https://github.com/Hackl0us/SS-Rule-Snippet/wiki/Quantumult)
 * [Surge](https://github.com/Hackl0us/SS-Rule-Snippet/wiki/Surge)
 
-## 更新日志
-* [Change Log](https://github.com/Hackl0us/SS-Rule-Snippet/blob/master/Changelog.md)
+## 关于项目
+* [更新日志](https://github.com/Hackl0us/SS-Rule-Snippet/blob/master/Changelog.md)
+* [参考与鸣谢](https://github.com/Hackl0us/SS-Rule-Snippet/wiki/Acknowledgement)
