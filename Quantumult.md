@@ -1,5 +1,3 @@
-# Quantumult 规则导入方法
-
 1. 打开 Quantumult，点击菜单中的 Settings，然后点击 Favourites。
 ![](http://ok9svak43.bkt.clouddn.com/Fn6FV4OmHl3ZcczbbsfMzSKezanZ.PNG)
 2. 点击 Favourites 页面右上角的 + 号，弹出的菜单中，选择 Filter。
