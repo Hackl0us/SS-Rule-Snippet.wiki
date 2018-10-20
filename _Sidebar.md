@@ -5,6 +5,8 @@
   * [Surge 3](https://github.com/Hackl0us/SS-Rule-Snippet/wiki/Surge#surge-3)
   * [Surge Legacy](https://github.com/Hackl0us/SS-Rule-Snippet/wiki/Surge#surge-legacy)
   * [Surge for macOS](https://github.com/Hackl0us/SS-Rule-Snippet/wiki/Surge#surge-for-macos)
+* [clash(X)](https://github.com/Hackl0us/SS-Rule-Snippet/wiki/clash(X))
+
 
 ## 关于项目
 * [更新日志](https://github.com/Hackl0us/SS-Rule-Snippet/blob/master/Changelog.md)
