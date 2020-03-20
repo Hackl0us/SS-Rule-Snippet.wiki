@@ -24,15 +24,15 @@ clashX `1.6.0+` 与 clash `0.8+` 配置文件可通用。
 ### Windows
 
 1. “开始” - “运行”（或按 `Win` + `R` 组合键），输入 `cmd` 后运行“命令提示符”。
-2. 复制并执行以下命令：`mkdir %HOMEPATH%\.config\clash && cd /d %HOMEPATH%\.config\clash && certutil.exe -urlcache -split -f "https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/LAZY_RULES/clash.yaml" config.yaml && explorer .`
+2. 复制并执行以下命令：`mkdir %HOMEPATH%\.config\clash && cd /d %HOMEPATH%\.config\clash && certutil.exe -urlcache -split -f "https://cdn.jsdelivr.net/gh/Hackl0us/SS-Rule-Snippet@master/LAZY_RULES/clash.yaml" config.yaml && explorer .`
 3. 在弹出的“资源管理器”窗口中，使用文本编辑工具编辑 `config.yaml` 配置文件即可。
 
 ### macOS
 1. 运行 “终端” App。
-2. 复制并执行以下命令：`mkdir -p $HOME/.config/clash/ && cd $HOME/.config/clash/ && sudo curl -o ./config.yaml https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/LAZY_RULES/clash.yaml -k -s && sudo chmod 775 ./config.yaml && open .`
+2. 复制并执行以下命令：`mkdir -p $HOME/.config/clash/ && cd $HOME/.config/clash/ && sudo curl -o ./config.yaml https://cdn.jsdelivr.net/gh/Hackl0us/SS-Rule-Snippet@master/LAZY_RULES/clash.yaml -k -s && sudo chmod 775 ./config.yaml && open .`
 3. 在弹出的“Finder”窗口中，使用文本编辑工具编辑 `config.yaml` 配置文件即可。
 
 ### Linux
-1. 复制并执行以下命令：`mkdir -p $HOME/.config/clash/ && cd $HOME/.config/clash/ && sudo curl -o ./config.yaml https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/LAZY_RULES/clash.yaml -k -s && sudo chmod 775 ./config.yaml`
+1. 复制并执行以下命令：`mkdir -p $HOME/.config/clash/ && cd $HOME/.config/clash/ && sudo curl -o ./config.yaml https://cdn.jsdelivr.net/gh/Hackl0us/SS-Rule-Snippet@master/LAZY_RULES/clash.yaml -k -s && sudo chmod 775 ./config.yaml`
 2. 使用 `nano` / `vim` / `gedit` 等类似工具编辑当前目录下 `config.yaml` 配置文件即可。
 
